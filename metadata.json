@@ -1,0 +1,6 @@
+{
+  "name": "UE 03 · Quantum Box & Scale Lab",
+  "description": "Interactive companion learning lab for Physical Chemistry II (UE 03 – Wave Mechanics, Box Models & Atomic Orbitals, FH IMC Krems).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
